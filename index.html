@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shared design for the securityjunky.com sites</title>
+<script>(function(){var c=document.cookie,r=document.documentElement,t=c.match(/(?:^|; )sd-theme=(iris|volt|ember)/),m=c.match(/(?:^|; )sd-mode=(dark|light)/);if(t)r.setAttribute('data-theme',t[1]);if(m)r.setAttribute('data-mode',m[1]);})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<style>
+  body { margin: 0; background: var(--sd-bg); color: var(--sd-text); font: 400 16px/1.6 var(--sd-font-sans); }
+  p, h1, h2 { margin: 0; }
+  main { max-width: var(--sd-maxw); margin: 0 auto; padding: 48px 28px 96px; display: flex; flex-direction: column; gap: 72px; }
+  section { display: flex; flex-direction: column; gap: 16px; }
+  .shot { border: 1px solid var(--sd-border); border-radius: 18px; overflow: hidden; }
+  .pad { padding: clamp(28px, 6vw, 72px) clamp(22px, 5vw, 64px); }
+  .hero { display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-end; }
+  .hero > div:first-child { flex: 999 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+  .facts { flex: 1 1 240px; }
+  .facts div { display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-top: 1px solid var(--sd-border); font-size: 14px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 20px; align-items: center; }
+  .table { overflow-x: auto; }
+  .table > div { min-width: 600px; }
+  .trow { display: grid; grid-template-columns: 120px minmax(0, 1fr) 120px 96px; gap: 14px; padding: 13px 0; border-top: 1px solid var(--sd-border); align-items: center; font-size: 14px; }
+  .trow span:last-child { text-align: right; }
+  .search { flex: 999 1 320px; min-width: 0; display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 18px; border-radius: 999px; border: 1px solid var(--sd-accent); background: var(--sd-surface); }
+  .search input { flex: 1; min-width: 0; background: transparent; border: 0; outline: 0; color: var(--sd-text); font: 400 15px var(--sd-font-sans); }
+  .rules { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0 40px; }
+  .rules div { padding: 20px 0; border-top: 1px solid var(--sd-border); }
+  .rules b { display: block; font-size: 18px; font-weight: 600; }
+  code { font: 400 15px var(--sd-font-mono); padding: 2px 7px; border-radius: 6px; background: var(--sd-surface); border: 1px solid var(--sd-border); }
+</style>
+</head>
+<body>
+<nav class="sd-nav" aria-label="Sites">
+  <a class="sd-brand" href="https://aivault.securityjunky.com/">shantanu<b>.</b>g <span class="sd-muted">/ design</span></a>
+  <div class="sd-nav-links">
+    <a href="https://aivault.securityjunky.com/">Work</a>
+    <a href="https://securityjunky.com/">Blog</a>
+    <a href="https://vrp-reports.aivault.securityjunky.com/">Chromium VRP</a>
+    <a href="https://zdi-dashboard.pages.dev/">ZDI</a>
+    <a href="https://resume.aivault.securityjunky.com/">Résumé</a>
+    <span class="sd-themes" role="group" aria-label="Color theme">
+      <button class="sd-dot" type="button" data-sd-theme="iris" style="--sd-dot:#8F7BFF" aria-label="Iris theme"></button>
+      <button class="sd-dot" type="button" data-sd-theme="volt" style="--sd-dot:#C8F03C" aria-label="Volt theme"></button>
+      <button class="sd-dot" type="button" data-sd-theme="ember" style="--sd-dot:#FF6A3D" aria-label="Ember theme"></button>
+      <button class="sd-mode" type="button" data-sd-mode-toggle>Light</button>
+    </span>
+  </div>
+</nav>
+<main>
+  <section>
+    <div class="sd-label">Shared design · tokens, components and three sample pages</div>
+    <h1 class="sd-display" style="font-size: clamp(40px, 7vw, 84px); max-width: 900px">Text first. One color. One button.</h1>
+    <p class="sd-muted" style="max-width: 640px; font-size: 18px">This is the look all my sites share. Use the three dots in the header to change the color theme, and the switch next to them for dark or light.</p>
+  </section>
+
+  <section>
+    <div class="sd-label">Sample 1 · Home page</div>
+    <div class="shot">
+      <div class="pad hero">
+        <div>
+          <h2 class="sd-display" style="font-size: clamp(40px, 6.5vw, 80px)">I build things that <span style="color: var(--sd-accent-text)">break</span> things.</h2>
+          <p class="sd-muted" style="max-width: 520px; font-size: 18px">I'm Shantanu. I work on AppSec, cloud hardening and AI security automation. This page lists what I have built, broken and written about.</p>
+          <div class="actions"><a class="sd-btn" href="#rules">See the work <span aria-hidden="true">↓</span></a><a class="sd-link" href="#rules">Read the résumé</a></div>
+        </div>
+        <div class="facts">
+          <div><span class="sd-label">Now</span><span>Security Tech Lead, Deriv</span></div>
+          <div><span class="sd-label">Certified</span><span>OSWE · OSCP</span></div>
+          <div style="border-bottom: 1px solid var(--sd-border)"><span class="sd-label">In security</span><span>Since 2020</span></div>
+        </div>
+      </div>
+      <div class="pad" style="padding-top: 0">
+        <div class="sd-label" style="padding-bottom: 12px">Selected work</div>
+        <a class="sd-row" href="#rules"><span class="sd-row-name">Chromium VRP archive</span><span class="sd-row-line">Public reports with bounties and PoC files, searchable</span><span class="sd-row-meta">weekly</span><span class="sd-row-arrow" aria-hidden="true">↗</span></a>
+        <a class="sd-row" href="#rules"><span class="sd-row-name">ZDI advisories</span><span class="sd-row-line">Published and upcoming advisories in one dashboard</span><span class="sd-row-meta">daily</span><span class="sd-row-arrow" aria-hidden="true">↗</span></a>
+        <a class="sd-row" href="#rules"><span class="sd-row-name">OSWE write-up</span><span class="sd-row-line">How I passed on the first attempt, and where I panicked</span><span class="sd-row-meta">2026</span><span class="sd-row-arrow" aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sd-label">Sample 2 · Data site</div>
+    <div class="shot pad" style="display: flex; flex-direction: column; gap: 28px">
+      <div><h2 class="sd-display" style="font-size: clamp(32px, 5vw, 56px)">Chromium VRP reports</h2><p class="sd-muted">Every publicly disclosed report that got a reward.</p></div>
+      <div class="actions" style="gap: 10px">
+        <label class="search"><span class="sd-label" style="letter-spacing: 0">Search</span><input type="text" placeholder="ID, title, component or CVE"></label>
+        <button class="sd-pill" type="button">Severity</button><button class="sd-pill" type="button">Year</button><button class="sd-pill" type="button">JSON</button>
+      </div>
+      <div class="table"><div>
+        <div class="trow sd-label" style="border-top: 0"><span>ID</span><span>Title</span><span>Severity</span><span>Bounty</span></div>
+        <div class="trow"><span><a class="sd-link sd-mono" href="#rules">000000001</a></span><span>Sample title of a sandbox escape report</span><span class="sd-sev" data-sev="high">High</span><span class="sd-mono">$25,000</span></div>
+        <div class="trow"><span><a class="sd-link sd-mono" href="#rules">000000002</a></span><span>Sample title of a memory corruption report</span><span class="sd-sev" data-sev="critical">Critical</span><span class="sd-mono">$20,000</span></div>
+        <div class="trow"><span><a class="sd-link sd-mono" href="#rules">000000003</a></span><span>Sample title of a WebAssembly report</span><span class="sd-sev" data-sev="medium">Medium</span><span class="sd-mono">$3,000</span></div>
+        <div class="trow"><span><a class="sd-link sd-mono" href="#rules">000000004</a></span><span>Sample title of a UI spoofing report</span><span class="sd-sev" data-sev="low">Low</span><span class="sd-mono">$1,000</span></div>
+      </div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sd-label">Sample 3 · Reading page</div>
+    <div class="shot pad"><div style="max-width: var(--sd-measure); display: flex; flex-direction: column; gap: 22px">
+      <div class="sd-label">Jan 2026 · 9 min read · OSWE</div>
+      <h2 class="sd-display" style="font-size: clamp(34px, 5vw, 60px)">My journey to OSWE</h2>
+      <p style="font-size: 20px; line-height: 1.55">How I prepared, where I got lazy, and the two times I panicked during the 48-hour exam.</p>
+      <p class="sd-muted" style="font-size: 17px; line-height: 1.75">Body text is 17 px with a line height of 1.75, in a column of about 65 characters. Links look like <a class="sd-link" href="#rules">this one</a>, and code looks like <code>ffuf -w list.txt</code>.</p>
+    </div></div>
+  </section>
+
+  <section id="rules">
+    <div class="sd-label">The rules</div>
+    <div class="rules">
+      <div><b>One sentence, then the work</b><span class="sd-muted">The home page says who I am once and lists the work as one-line rows.</span></div>
+      <div><b>Type does the work</b><span class="sd-muted">Bricolage Grotesque for titles and numbers, Geist for text, Geist Mono for data.</span></div>
+      <div><b>One accent color</b><span class="sd-muted">It marks links, the main button and the current site. It never fills large areas.</span></div>
+      <div><b>One filled button per page</b><span class="sd-muted">The label says what happens. Other actions are plain links or outline pills.</span></div>
+      <div><b>Say each thing once</b><span class="sd-muted">Title, role and numbers appear one time per page.</span></div>
+      <div><b>Readable in both modes</b><span class="sd-muted">Text keeps a contrast of 4.5 to 1 or better. Severity uses a shape and a word, not color alone.</span></div>
+    </div>
+  </section>
+</main>
+<script src="theme.js"></script>
+</body>
+</html>
