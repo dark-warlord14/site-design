@@ -1,6 +1,6 @@
 # site-design
 
-The shared look for my sites: [AI Vault](https://aivault.securityjunky.com/), [SecurityJunky](https://securityjunky.com/), the [résumé](https://resume.aivault.securityjunky.com/), the [Chromium VRP archive](https://vrp-reports.aivault.securityjunky.com/) and the [ZDI advisories dashboard](https://zdi-dashboard.pages.dev/).
+The shared look for my sites: [AI Vault](https://aivault.securityjunky.com/), [SecurityJunky](https://securityjunky.com/), the [résumé](https://resume.aivault.securityjunky.com/), the [Chromium VRP archive](https://vrp-reports.aivault.securityjunky.com/) and the [ZDI advisories dashboard](https://zdi.aivault.securityjunky.com/).
 
 I got tired of every site having its own colors and buttons, so the design lives here once and each site copies it.
 
