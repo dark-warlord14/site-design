@@ -9,7 +9,7 @@ I got tired of every site having its own colors and buttons, so the design lives
 | File | What it is |
 |---|---|
 | `tokens.css` | Colors, fonts and sizes as CSS variables. Three themes (Iris, Volt, Ember), each in dark and light. |
-| `components.css` | The shared pieces: button, pill, link, header, theme picker, work rows, severity marks. |
+| `components.css` | The shared pieces: page column, button, pill, link, header, theme picker, work rows, severity marks, and for the data sites: stat tiles, search fields, tables and badges. Also code blocks and images in long text. |
 | `theme.js` | The theme picker. It remembers the choice across the sites. |
 | `index.html` | A preview with three sample pages. Open it in a browser. |
 | `sync.sh` | Copies the three files above into a site. |
