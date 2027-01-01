@@ -12,7 +12,8 @@ I got tired of every site having its own colors and buttons, so the design lives
 | `components.css` | The shared pieces: page column, button, pill, link, header, theme picker, work rows, severity marks, and for the data sites: stat tiles, search fields, tables and badges. Also code blocks and images in long text. |
 | `theme.js` | The theme picker. It remembers the choice across the sites. |
 | `index.html` | A preview with three sample pages. Open it in a browser. |
-| `sync.sh` | Copies the three files above into a site. |
+| `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png` | The icon all the sites use in the browser tab. |
+| `sync.sh` | Copies the files above into a site. |
 
 ## The rules
 
