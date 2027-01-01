@@ -165,10 +165,10 @@ select.sd-field { cursor: pointer; }
 .sd-back:hover { color: var(--sd-text); }
 /* One record (a report, an advisory): a reading column that starts at the page edge. */
 .sd-detail { max-width: 860px; }
-.sd-meta { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 1px; margin: 0;
-  border: 1px solid var(--sd-border); border-radius: var(--sd-radius-sm); background: var(--sd-border); overflow: hidden; }
-.sd-meta > div { display: flex; flex-direction: column; gap: 5px; min-width: 0; padding: 12px 14px;
-  background: color-mix(in srgb, var(--sd-surface) 50%, var(--sd-bg)); }
+.sd-meta { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); margin: 0; overflow: hidden;
+  border: 1px solid var(--sd-border); border-radius: var(--sd-radius-sm); background: color-mix(in srgb, var(--sd-surface) 50%, var(--sd-bg)); }
+.sd-meta > div { display: flex; flex-direction: column; gap: 5px; min-width: 0; padding: 12px 14px; margin: 0 -1px -1px 0;
+  border-right: 1px solid var(--sd-border); border-bottom: 1px solid var(--sd-border); }
 .sd-meta dt { font-size: 11.5px; color: var(--sd-muted); }
 .sd-meta dd { margin: 0; font-size: 14px; color: var(--sd-text); overflow-wrap: anywhere; }
 
